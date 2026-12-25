@@ -286,7 +286,7 @@ It is not yet intended for unrestricted public use or processing sensitive produ
 
 ## 👩‍💻 Author
 
-**Janvi Reddy**
+**Phanideep Reddy**
 
 Software Engineering | Data Quality | Data Validation | Test Automation
 
